@@ -1,0 +1,28 @@
+body {
+  background-color: blanchedalmond;
+  text-align: center;
+  font-family: Arial;
+  animation: fadeIn 0.8s ease-in;
+  margin-top: 100px;
+  color: purple
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+#count{
+    color: cadetblue;
+}
+button {
+  padding: 10px 20px;
+  margin: 10px;
+transition: 0.3s;
+  font-size: 18px;
+  color: coral;
+  border-color: cornflowerblue;
+}
+button:hover {
+    background-color: burlywood;
+    color: brown;
+    transform: scale(1,1);
+}
